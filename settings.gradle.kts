@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "baseProj5"
+rootProject.name = "igeigean_235"
 include(":app")
  
